@@ -22,11 +22,13 @@ import beatcoachwebsite.composeapp.generated.resources.pages__features__audio__b
 import beatcoachwebsite.composeapp.generated.resources.pages__features__audio__bullet_1
 import beatcoachwebsite.composeapp.generated.resources.pages__features__audio__bullet_2
 import beatcoachwebsite.composeapp.generated.resources.pages__features__audio__bullet_3
+import beatcoachwebsite.composeapp.generated.resources.pages__features__audio__bullet_4
 import beatcoachwebsite.composeapp.generated.resources.pages__features__audio__title
 import beatcoachwebsite.composeapp.generated.resources.pages__features__documents__benefit
 import beatcoachwebsite.composeapp.generated.resources.pages__features__documents__bullet_1
 import beatcoachwebsite.composeapp.generated.resources.pages__features__documents__bullet_2
 import beatcoachwebsite.composeapp.generated.resources.pages__features__documents__bullet_3
+import beatcoachwebsite.composeapp.generated.resources.pages__features__documents__bullet_4
 import beatcoachwebsite.composeapp.generated.resources.pages__features__documents__title
 import beatcoachwebsite.composeapp.generated.resources.pages__features__exercises__benefit
 import beatcoachwebsite.composeapp.generated.resources.pages__features__exercises__bullet_1
@@ -44,11 +46,13 @@ import beatcoachwebsite.composeapp.generated.resources.pages__features__metronom
 import beatcoachwebsite.composeapp.generated.resources.pages__features__metronome__bullet_1
 import beatcoachwebsite.composeapp.generated.resources.pages__features__metronome__bullet_2
 import beatcoachwebsite.composeapp.generated.resources.pages__features__metronome__bullet_3
+import beatcoachwebsite.composeapp.generated.resources.pages__features__metronome__bullet_4
 import beatcoachwebsite.composeapp.generated.resources.pages__features__metronome__title
 import beatcoachwebsite.composeapp.generated.resources.pages__features__midi__benefit
 import beatcoachwebsite.composeapp.generated.resources.pages__features__midi__bullet_1
 import beatcoachwebsite.composeapp.generated.resources.pages__features__midi__bullet_2
 import beatcoachwebsite.composeapp.generated.resources.pages__features__midi__bullet_3
+import beatcoachwebsite.composeapp.generated.resources.pages__features__midi__bullet_4
 import beatcoachwebsite.composeapp.generated.resources.pages__features__midi__title
 import beatcoachwebsite.composeapp.generated.resources.pages__features__songs__benefit
 import beatcoachwebsite.composeapp.generated.resources.pages__features__songs__bullet_1
@@ -147,6 +151,7 @@ private fun featureSections(): List<FeatureSection> = listOf(
             Res.string.pages__features__metronome__bullet_1,
             Res.string.pages__features__metronome__bullet_2,
             Res.string.pages__features__metronome__bullet_3,
+            Res.string.pages__features__metronome__bullet_4,
         ),
         tags = setOf(FeatureTag.PRACTICE, FeatureTag.PLAYBACK),
     ),
@@ -175,6 +180,7 @@ private fun featureSections(): List<FeatureSection> = listOf(
             Res.string.pages__features__audio__bullet_1,
             Res.string.pages__features__audio__bullet_2,
             Res.string.pages__features__audio__bullet_3,
+            Res.string.pages__features__audio__bullet_4,
         ),
         tags = setOf(FeatureTag.PLAYBACK),
     ),
@@ -187,6 +193,7 @@ private fun featureSections(): List<FeatureSection> = listOf(
             Res.string.pages__features__documents__bullet_1,
             Res.string.pages__features__documents__bullet_2,
             Res.string.pages__features__documents__bullet_3,
+            Res.string.pages__features__documents__bullet_4,
         ),
         tags = setOf(FeatureTag.ORGANIZE),
     ),
@@ -215,6 +222,7 @@ private fun featureSections(): List<FeatureSection> = listOf(
             Res.string.pages__features__midi__bullet_1,
             Res.string.pages__features__midi__bullet_2,
             Res.string.pages__features__midi__bullet_3,
+            Res.string.pages__features__midi__bullet_4,
         ),
         tags = setOf(FeatureTag.SETUP, FeatureTag.PLAYBACK),
     ),

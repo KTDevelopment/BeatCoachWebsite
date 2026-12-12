@@ -12,13 +12,13 @@ Die Inhalte bilden die **tatsächlichen App-Funktionen** ab (nutzerorientiert, m
 
 | Sektion | Kernbotschaft | Punkte (aus App) | Icon (LineAwesome) |
 |---|---|---|---|
-| Metronom | Präzises Timing, flexibel einstellbar | BPM, Start/Stop, Akzente, Subdivisions/Notenauswahl, Lautstärke je Note/Subdivision | `ClockSolid` / `VolumeUpSolid` |
-| Songs & Parts | Proben strukturiert organisieren | Songs, Parts (Phrase, Accelerando, Ritardando), BPM/Takt/Counts, Parts/Part-Gruppen abspielen | `FileAudio` / `PuzzlePieceSolid` |
-| Audio & Playback | Mit eigenem Material üben | Mehrere Audio-Tracks, Tempo/Geschwindigkeit, Loop, zu Part springen, Count-In | `MusicSolid` / `PlaySolid` |
-| Dokumente & Noten | Alles zum Song an einem Ort | PDF-Import, Ordnerstruktur, integrierter PDF-Viewer, Drag & Drop | `FilePdfSolid` / `FolderSolid` |
-| Übungen & Fortschritt | Gezielt besser werden | Silent Beat, Tempo Change, Song-/Part-Wiederholungen, „Passes“ tracken | `SyncSolid` / `ChartLineSolid` |
-| MIDI & Einstellungen | An dein Setup anpassbar | Wiedergabe Audio/MIDI, MIDI-Geräteauswahl, Count-In, Tonhöhe/Pitch, Tutorials | `PlugSolid` / `CogSolid` |
-| Import/Export | Daten mitnehmen | Export/Import von Songs inkl. Anhängen im `.beatcz`-Format | `FileImportSolid` / `FileExportSolid` |
+| Metronom | Präzises Timing, flexibel einstellbar | BPM, Start/Stop, Akzente (erster Schlag pro Takt, auch in Songs/Übungen), Subdivisions/Notenauswahl, Lautstärke je Note (Viertel/Achtel/Sechzehntel/Triole), Widget auf dem Startbildschirm | `ClockSolid` / `VolumeUpSolid` |
+| Songs & Parts | Proben strukturiert organisieren | Songs, Parts (Phrase, Accelerando, Ritardando), BPM/Taktart (Beats pro Takt, Takte, Zählzeit)/Counts, Parts/Part-Gruppen abspielen | `FileAudio` / `PuzzlePieceSolid` |
+| Audio & Playback | Mit eigenem Material üben | Mehrere Audio-Tracks, Tempo/Geschwindigkeit, Loop, zu Part springen, Count-In, gelöschte Tracks per Undo wiederherstellen | `MusicSolid` / `PlaySolid` |
+| Dokumente & Noten | Alles zum Song an einem Ort | PDF-Import, Ordnerstruktur, Vollbild-PDF-Viewer, Drag & Drop, gelöschte Dokumente per Undo wiederherstellen | `FilePdfSolid` / `FolderSolid` |
+| Übungen & Fortschritt | Gezielt besser werden | Silent Beat, Tempo Change, Song-/Part-Wiederholungen, „Passes“ tracken, Akzent auf erstem Schlag pro Takt | `SyncSolid` / `ChartLineSolid` |
+| MIDI & Einstellungen | An dein Setup anpassbar | Wiedergabe Audio/MIDI, MIDI-Geräteauswahl, Count-In, Tonhöhe/Pitch, Tutorials, Bildschirm beim Abspielen/Dokument eingeschaltet lassen | `PlugSolid` / `CogSolid` |
+| Import/Export | Daten mitnehmen | Export/Import von Songs inkl. Audio-Tracks und Dokumenten im `.beatcz`-Format | `FileImportSolid` / `FileExportSolid` |
 
 **CTA:** Store-Links zu Google Play und Apple App Store (Wiederverwendung von `androidAppLink`/`iosAppLink` aus `skeleton/header/SocialLinks.kt`).
 
