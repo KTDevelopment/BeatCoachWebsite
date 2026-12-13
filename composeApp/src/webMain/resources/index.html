@@ -33,6 +33,45 @@
 <body style="text-align: center; align-content: center">
 <h1 style="display: none" >Beatcoach - Das Metronom</h1>
 <img class="loading-image" src="beatcoach.png" alt="BeatCoach" style="width: 300px;">
+<script type="application/javascript">
+    /*
+     * Skiko/Emscripten queries the UNMASKED_VENDOR/RENDERER constants of the
+     * WEBGL_debug_renderer_info extension without enabling the extension first.
+     * Browsers answer with "INVALID_ENUM: getParameter: invalid parameter name,
+     * WEBGL_debug_renderer_info not enabled" and leave a GL error on the context.
+     * Enable the extension lazily and provide harmless fallbacks in case a
+     * browser hides it (e.g. Safari's fingerprinting protection).
+     */
+    (function () {
+        var EXT = 'WEBGL_debug_renderer_info';
+        var VENDOR = 0x9245;
+        var RENDERER = 0x9246;
+
+        function patch(proto) {
+            if (!proto || !proto.getParameter) {
+                return;
+            }
+            var getParameter = proto.getParameter;
+            proto.getParameter = function (pname) {
+                if (pname === VENDOR || pname === RENDERER) {
+                    var extension = null;
+                    try {
+                        extension = this.getExtension(EXT);
+                    } catch (ignored) {
+                        // Keep the fallback below.
+                    }
+                    if (!extension) {
+                        return pname === VENDOR ? 'WebKit' : 'WebKit WebGL';
+                    }
+                }
+                return getParameter.apply(this, arguments);
+            };
+        }
+
+        patch(window.WebGLRenderingContext && window.WebGLRenderingContext.prototype);
+        patch(window.WebGL2RenderingContext && window.WebGL2RenderingContext.prototype);
+    })();
+</script>
 <script type="application/javascript" src="composeApp.js"></script>
 </body>
 </html>
